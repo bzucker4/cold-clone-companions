@@ -1,0 +1,5 @@
+{
+  "name": "linksweep",
+  "version": "0.1.0",
+  "description": "Find broken relative file links in Markdown"
+}
