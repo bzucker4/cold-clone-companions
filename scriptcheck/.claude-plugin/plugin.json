@@ -1,0 +1,5 @@
+{
+  "name": "scriptcheck",
+  "version": "0.1.0",
+  "description": "Check README run commands against root package scripts"
+}
