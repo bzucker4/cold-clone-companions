@@ -1,0 +1,5 @@
+{
+  "name": "envcheck",
+  "version": "0.1.0",
+  "description": "Compare JS and TS environment references with .env.example"
+}
