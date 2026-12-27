@@ -1,0 +1,32 @@
+{
+  "name": "cold-clone-companions",
+  "owner": {
+    "name": "Cold Clone"
+  },
+  "plugins": [
+    {
+      "name": "envcheck",
+      "version": "0.1.0",
+      "description": "Compare JS and TS environment references with .env.example",
+      "source": "./envcheck"
+    },
+    {
+      "name": "linksweep",
+      "version": "0.1.0",
+      "description": "Find broken relative file links in Markdown",
+      "source": "./linksweep"
+    },
+    {
+      "name": "scriptcheck",
+      "version": "0.1.0",
+      "description": "Check README run commands against root package scripts",
+      "source": "./scriptcheck"
+    },
+    {
+      "name": "onboardscore",
+      "version": "0.1.0",
+      "description": "Score six README onboarding signals",
+      "source": "./onboardscore"
+    }
+  ]
+}
